@@ -166,6 +166,7 @@ services:
       - "ATTACHMENTS_DIR=${ATTACHMENTS_DIR}"
       - "TZ=${TZ:-UTC}"
       - "ENABLE_THEMES=${ENABLE_THEMES}"
+      - "DEFAULT_THEME=${DEFAULT_THEME}"
       # OIDC authentication settings
       - "OIDC_ENABLE=${OIDC_ENABLE}"
       - "OIDC_PROVIDER_URL=${OIDC_PROVIDER_URL}"
